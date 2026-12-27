@@ -1,6 +1,6 @@
 {
-  "surum": "0.9.3",
-  "ozet": "c7be260da91c8bfefc889d9a71134f4079fdb9406d792d196095d93265ad3e68",
-  "boy": 767392,
-  "not": "Bilgisayar açılınca kasa arka planda kendiliğinden başlar. Ayarlar > Bilgisayar açılınca bölümünden değiştirilebilir."
+  "surum": "0.9.4",
+  "ozet": "629e7590f6bc5d074c195f8d993c08408f7d34bd769fd1016b6b59dd39649318",
+  "boy": 767523,
+  "not": "Masaüstü simgesi artık kasa penceresini doğrudan Microsoft Edge ile açar."
 }
