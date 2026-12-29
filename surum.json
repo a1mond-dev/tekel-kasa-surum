@@ -1,6 +1,6 @@
 {
-  "surum": "0.9.4",
-  "ozet": "629e7590f6bc5d074c195f8d993c08408f7d34bd769fd1016b6b59dd39649318",
-  "boy": 767523,
-  "not": "Masaüstü simgesi artık kasa penceresini doğrudan Microsoft Edge ile açar."
+  "surum": "0.9.5",
+  "ozet": "18330fdd1f9d8934b783a4235e7bb06e7d421d7fde2139b77c1cd7f20c0fcb08",
+  "boy": 804328,
+  "not": "Telefon ve tablet kamerasıyla barkod okutma: barkod kutularının yanındaki simgeye dokunun."
 }
