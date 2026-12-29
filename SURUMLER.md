@@ -1,5 +1,8 @@
 # Sürümler
 
+## 0.11.1 (29.12.2026)
+Masaüstü ve Başlat menüsündeki simgenin adı SoftBY oldu.
+
 ## 0.11.0 (29.12.2026)
 Program artık SoftBY Akıllı Kasa ve Stok Programı adını taşıyor. Yeni logo, yeni giriş ekranı, simgeli ana sayfa ve ödeme düğmeleri. Kayıtlarınız ve klasörler aynı kaldı.
 

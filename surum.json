@@ -1,6 +1,6 @@
 {
-  "surum": "0.11.0",
-  "ozet": "b8047fe69ed31de4a9aa3fc05b68e87dae1e8017a8168df70319404cd00df162",
-  "boy": 1727025,
-  "not": "Program artık SoftBY Akıllı Kasa ve Stok Programı adını taşıyor. Yeni logo, yeni giriş ekranı, simgeli ana sayfa ve ödeme düğmeleri. Kayıtlarınız ve klasörler aynı kaldı."
+  "surum": "0.11.1",
+  "ozet": "074548f1484020ce176d62031bd7acf894a6444aca5509f060acd96d6de786d6",
+  "boy": 1727156,
+  "not": "Masaüstü ve Başlat menüsündeki simgenin adı SoftBY oldu."
 }
