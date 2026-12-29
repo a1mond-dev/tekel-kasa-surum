@@ -1,5 +1,8 @@
 # Sürümler
 
+## 0.12.0 (30.12.2026)
+Yedekten geri yükleme ve yeni bilgisayara taşıma eklendi. Güncelleme sırasında elektrik kesintisine karşı koruma. Bağlantı koparsa ödeme, alış, gider, sayım ve toplu zam iki kez yazılmaz. Disk ve saat uyarıları.
+
 ## 0.11.2 (29.12.2026)
 Masaüstü simgesinin adı ve resmi güncellemeden sonra değişmiyordu, düzeltildi.
 

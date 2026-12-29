@@ -1,6 +1,6 @@
 # SoftBY Akıllı Kasa ve Stok Programı
 
-Tekel bayi, büfe ve marketler için kasa, stok ve veresiye programı. Güncel sürüm: **0.11.2** (29.12.2026)
+Tekel bayi, büfe ve marketler için kasa, stok ve veresiye programı. Güncel sürüm: **0.12.0** (30.12.2026)
 
 ## [Kurulum dosyasını indir (TekelKasa-Kurulum.zip, 36 MB)](https://github.com/a1mond-dev/tekel-kasa-surum/raw/main/TekelKasa-Kurulum.zip)
 
@@ -48,6 +48,13 @@ Program yeni sürümü kendisi bulur. Menüde **Güncelleme var** çıkınca bas
 
 Düğme çalışmazsa: **Ayarlar → Programı kapat** deyin, kurulum dosyasını yeniden indirip TekelKasa klasörünü eskisinin üstüne kopyalayın ("Değiştir"), sonra Windows + R'ye `C:\TekelKasa\node.exe C:\TekelKasa\kasa.js` yazıp Enter'a basın.
 
+## Yeni bilgisayara taşıma
+1. Eski bilgisayarda **Ayarlar → Yedek → Şimdi yedekle** deyin. İkinci yedek klasörünü (USB bellek ya da Google Drive) yeni bilgisayara takın veya açın.
+2. Yeni bilgisayara programı yukarıdaki gibi kurun. İlk ekranda ad ve PIN yazmak yerine **Yedeğim var, geri yükle**'ye basın, yedeği seçin.
+3. Eski PIN'inizle girin. E-posta şifresini Ayarlar'dan yeniden yazın.
+
+Eski bilgisayar açılmıyorsa ikinci yedek klasöründeki en yeni yedek kullanılır. Bu yüzden ikinci klasörü mutlaka seçin.
+
 ## Sorun olursa
 | Sorun | Çözüm |
 |---|---|
@@ -55,6 +62,7 @@ Düğme çalışmazsa: **Ayarlar → Programı kapat** deyin, kurulum dosyasın�
 | Masaüstü simgesi engelleniyor | Başlat menüsündeki **SoftBY** simgesini deneyin. O açılırsa sağ tıklayıp **Dosya konumunu aç** deyin, simgeyi masaüstüne kopyalayın. |
 | "Programı kapat" dedikten sonra simge açılmıyor | Windows + R'ye `C:\TekelKasa\node.exe C:\TekelKasa\kasa.js` yazıp Enter'a basın ya da bilgisayarı yeniden başlatın. |
 | Windows "dosya bulunamadı" diyor | Klasörün yeri yanlış. `C:\TekelKasa\node.exe` dosyası olmalı. |
+| "Kayıt dosyası bulunamadı" ya da "Veritabanı dosyası bozulmuş" ekranı | Hiçbir şeyi silmeyin. Listeden son satışı en güncel olan yedeği seçin. |
 | Başka bir hata | Program açılıyorsa **Ayarlar → Yardım ve destek → Destek dosyası indir** deyin. Bu dosyayı ve ekranın fotoğrafını programı size veren kişiye gönderin. |
 
 ## Kayıtlarınız nerede?

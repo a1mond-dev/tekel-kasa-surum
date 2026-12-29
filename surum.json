@@ -1,6 +1,6 @@
 {
-  "surum": "0.11.2",
-  "ozet": "2cb0b9c30a17f1d3754a2a5581a39e27838c473a170cd34ee3acc8d047855cd4",
-  "boy": 1727833,
-  "not": "Masaüstü simgesinin adı ve resmi güncellemeden sonra değişmiyordu, düzeltildi."
+  "surum": "0.12.0",
+  "ozet": "b60a13645b40799f99c2ac1e21ce3a08d001b31916ee45e3b55ca811d293f086",
+  "boy": 1738025,
+  "not": "Yedekten geri yükleme ve yeni bilgisayara taşıma eklendi. Güncelleme sırasında elektrik kesintisine karşı koruma. Bağlantı koparsa ödeme, alış, gider, sayım ve toplu zam iki kez yazılmaz. Disk ve saat uyarıları."
 }
