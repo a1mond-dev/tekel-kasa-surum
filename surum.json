@@ -1,6 +1,6 @@
 {
-  "surum": "0.9.6",
-  "ozet": "82e54b328c61054500f40439b800cfdeea53fe4caed7033492bc601a7f34c90f",
-  "boy": 1386307,
-  "not": "PDF fiyat listesinden geliş ve satış fiyatı güncelleme (Ürünler → PDF fiyat listesi)."
+  "surum": "0.10.0",
+  "ozet": "b78ba6b76ff96c2d817a569c86bb81f0e8529e1cd2875a0bd60406f48276b4f5",
+  "boy": 1662168,
+  "not": "Hazır barkod kataloğu; sayım ve hızlı giriş tek ekranda; sigara sayımı; ürün listesi (yazdır / Excel); fiyatı değişen ürünler için raf etiketi sorusu; alacak listesi ve gecikmiş veresiye uyarısı; fişi okutarak iade; kontrol edilecek işlemler raporu; satış ekranında Fiş yazdır düğmesi ve her satışta fiş için Açık/Kapalı ayarı; program içinde Yardım; tek satırlık kurulum. Müşteriler sayfasındaki yerleşim hatası düzeltildi."
 }
