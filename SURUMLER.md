@@ -1,5 +1,8 @@
 # Sürümler
 
+## 0.11.2 (29.12.2026)
+Masaüstü simgesinin adı ve resmi güncellemeden sonra değişmiyordu, düzeltildi.
+
 ## 0.11.1 (29.12.2026)
 Masaüstü ve Başlat menüsündeki simgenin adı SoftBY oldu.
 

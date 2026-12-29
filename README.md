@@ -1,6 +1,6 @@
 # SoftBY Akıllı Kasa ve Stok Programı
 
-Tekel bayi, büfe ve marketler için kasa, stok ve veresiye programı. Güncel sürüm: **0.11.1** (29.12.2026)
+Tekel bayi, büfe ve marketler için kasa, stok ve veresiye programı. Güncel sürüm: **0.11.2** (29.12.2026)
 
 ## [Kurulum dosyasını indir (TekelKasa-Kurulum.zip, 36 MB)](https://github.com/a1mond-dev/tekel-kasa-surum/raw/main/TekelKasa-Kurulum.zip)
 
@@ -33,7 +33,7 @@ C:\TekelKasa\node.exe C:\TekelKasa\kasa.js
 4. Kasa penceresi açılır. İşletme adını, adınızı ve bir PIN yazın. **PIN'i unutmayın.**
 5. Masaüstüne ve Başlat menüsüne **SoftBY** simgesi eklenir.
 
-Kurulum klasörü ve kayıt klasörü programın ilk adıyla, **Tekel Kasa** olarak kalmıştır; aynı programdır. 0.11.1 öncesinden kalan **Tekel Kasa** simgesinin adı güncellemeyle **SoftBY** olur.
+Kurulum klasörü ve kayıt klasörü programın ilk adıyla, **Tekel Kasa** olarak kalmıştır; aynı programdır. Eski sürümlerden kalan **Tekel Kasa** simgesinin adı güncellemeyle **SoftBY** olur.
 
 ## İlk ayarlar
 1. **Ürünler → Excel'den al** ile ürün listenizi aktarın ya da **Sayım / Hızlı giriş** ile barkod okutarak girin.
