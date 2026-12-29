@@ -1,6 +1,6 @@
 {
-  "surum": "0.10.1",
-  "ozet": "1993b573792146579f579d512459a738cf808c5765cca4992541c635c15058db",
-  "boy": 1663558,
-  "not": "Müşteri seçilen satışın (veresiye dahil) fişi WhatsApp'tan hazır mesajla gönderilebilir. Telefonu kayıtlı olmayan müşteride numara sorulur."
+  "surum": "0.11.0",
+  "ozet": "b8047fe69ed31de4a9aa3fc05b68e87dae1e8017a8168df70319404cd00df162",
+  "boy": 1727025,
+  "not": "Program artık SoftBY Akıllı Kasa ve Stok Programı adını taşıyor. Yeni logo, yeni giriş ekranı, simgeli ana sayfa ve ödeme düğmeleri. Kayıtlarınız ve klasörler aynı kaldı."
 }

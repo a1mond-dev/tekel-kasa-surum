@@ -1,6 +1,6 @@
-# Tekel Kasa
+# SoftBY Akıllı Kasa ve Stok Programı
 
-Tekel bayi ve büfeler için kasa programı. Güncel sürüm: **0.10.1** (29.12.2026)
+Tekel bayi, büfe ve marketler için kasa, stok ve veresiye programı. Güncel sürüm: **0.11.0** (29.12.2026)
 
 ## [Kurulum dosyasını indir (TekelKasa-Kurulum.zip, 36 MB)](https://github.com/a1mond-dev/tekel-kasa-surum/raw/main/TekelKasa-Kurulum.zip)
 
@@ -33,6 +33,8 @@ C:\TekelKasa\node.exe C:\TekelKasa\kasa.js
 4. Kasa penceresi açılır. İşletme adını, adınızı ve bir PIN yazın. **PIN'i unutmayın.**
 5. Masaüstüne ve Başlat menüsüne **Tekel Kasa** simgesi eklenir.
 
+Programın masaüstü simgesi, kurulum klasörü ve kayıt klasörü ilk adıyla, **Tekel Kasa** olarak kalmıştır; aynı programdır.
+
 ## İlk ayarlar
 1. **Ürünler → Excel'den al** ile ürün listenizi aktarın ya da **Sayım / Hızlı giriş** ile barkod okutarak girin.
 2. **Ayarlar → Yedek:** İkinci yedek klasörü olarak USB bellek ya da Google Drive klasörü seçin.
@@ -49,6 +51,7 @@ Düğme çalışmazsa: **Ayarlar → Programı kapat** deyin, kurulum dosyasın�
 ## Sorun olursa
 | Sorun | Çözüm |
 |---|---|
+| Güncellemeden sonra masaüstünde eski logo görünüyor | Bilgisayarı yeniden başlatın. Windows simgeyi bir süre eski hâliyle hatırlayabilir; program yine çalışır. |
 | Masaüstü simgesi engelleniyor | Başlat menüsündeki **Tekel Kasa** simgesini deneyin. O açılırsa sağ tıklayıp **Dosya konumunu aç** deyin, simgeyi masaüstüne kopyalayın. |
 | "Programı kapat" dedikten sonra simge açılmıyor | Windows + R'ye `C:\TekelKasa\node.exe C:\TekelKasa\kasa.js` yazıp Enter'a basın ya da bilgisayarı yeniden başlatın. |
 | Windows "dosya bulunamadı" diyor | Klasörün yeri yanlış. `C:\TekelKasa\node.exe` dosyası olmalı. |

@@ -1,5 +1,8 @@
 # Sürümler
 
+## 0.11.0 (29.12.2026)
+Program artık SoftBY Akıllı Kasa ve Stok Programı adını taşıyor. Yeni logo, yeni giriş ekranı, simgeli ana sayfa ve ödeme düğmeleri. Kayıtlarınız ve klasörler aynı kaldı.
+
 ## 0.10.1 (29.12.2026)
 Müşteri seçilen satışın (veresiye dahil) fişi WhatsApp'tan hazır mesajla gönderilebilir. Telefonu kayıtlı olmayan müşteride numara sorulur.
 
