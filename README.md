@@ -1,6 +1,6 @@
 # Tekel Kasa
 
-Tekel bayi ve büfeler için kasa programı. Güncel sürüm: **0.10.0** (29.12.2026)
+Tekel bayi ve büfeler için kasa programı. Güncel sürüm: **0.10.1** (29.12.2026)
 
 ## [Kurulum dosyasını indir (TekelKasa-Kurulum.zip, 36 MB)](https://github.com/a1mond-dev/tekel-kasa-surum/raw/main/TekelKasa-Kurulum.zip)
 

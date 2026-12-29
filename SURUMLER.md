@@ -1,5 +1,8 @@
 # Sürümler
 
+## 0.10.1 (29.12.2026)
+Müşteri seçilen satışın (veresiye dahil) fişi WhatsApp'tan hazır mesajla gönderilebilir. Telefonu kayıtlı olmayan müşteride numara sorulur.
+
 ## 0.10.0 (29.12.2026)
 Hazır barkod kataloğu; sayım ve hızlı giriş tek ekranda; sigara sayımı; ürün listesi (yazdır / Excel); fiyatı değişen ürünler için raf etiketi sorusu; alacak listesi ve gecikmiş veresiye uyarısı; fişi okutarak iade; kontrol edilecek işlemler raporu; satış ekranında Fiş yazdır düğmesi ve her satışta fiş için Açık/Kapalı ayarı; program içinde Yardım; tek satırlık kurulum. Müşteriler sayfasındaki yerleşim hatası düzeltildi.
 
