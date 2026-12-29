@@ -1,6 +1,6 @@
 {
-  "surum": "0.9.5",
-  "ozet": "18330fdd1f9d8934b783a4235e7bb06e7d421d7fde2139b77c1cd7f20c0fcb08",
-  "boy": 804328,
-  "not": "Telefon ve tablet kamerasıyla barkod okutma: barkod kutularının yanındaki simgeye dokunun."
+  "surum": "0.9.6",
+  "ozet": "82e54b328c61054500f40439b800cfdeea53fe4caed7033492bc601a7f34c90f",
+  "boy": 1386307,
+  "not": "PDF fiyat listesinden geliş ve satış fiyatı güncelleme (Ürünler → PDF fiyat listesi)."
 }
