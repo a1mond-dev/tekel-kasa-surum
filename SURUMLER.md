@@ -1,5 +1,8 @@
 # Sürümler
 
+## 0.16.0 (31.12.2026)
+Fatura takibi: faturası kesilen satış işaretlenip listeden düşer, kesilmeyenler ana sayfada ve sonraki günlerde hatırlatılır. Limit altındaki satışta da Fatura isteniyor düğmesiyle bilgi girilir. Fatura bilgileri müşteri kartında saklanır, aynı vergi numarası yazılınca hazır gelir. Tamamı iade edilen satış artık fatura beklemez.
+
 ## 0.15.1 (31.12.2026)
 Fatura bilgileri ekranına fatura türü (e-Arşiv / e-Fatura), ilçe, il ve fatura notu eklendi. Gün sonu listesi eksik bilgileri gösterir, satışın içinde faturaya yazılacak matrah ve KDV görünür.
 
