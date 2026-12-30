@@ -1,6 +1,6 @@
 {
-  "surum": "0.12.0",
-  "ozet": "b60a13645b40799f99c2ac1e21ce3a08d001b31916ee45e3b55ca811d293f086",
-  "boy": 1738025,
-  "not": "Yedekten geri yükleme ve yeni bilgisayara taşıma eklendi. Güncelleme sırasında elektrik kesintisine karşı koruma. Bağlantı koparsa ödeme, alış, gider, sayım ve toplu zam iki kez yazılmaz. Disk ve saat uyarıları."
+  "surum": "0.14.0",
+  "ozet": "cea5d668ea6f61f10a2f03dea55e49051970c7c284262b493bad0f4c19372e5d",
+  "boy": 1747232,
+  "not": "Yazarkasa fiş limitini aşan sepette uyarı, gün sonunda fatura kesilecek satışların listesi. Dolar ve euro ile satış da bu sürümle geldi."
 }

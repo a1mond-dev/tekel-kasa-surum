@@ -1,5 +1,11 @@
 # Sürümler
 
+## 0.14.0 (30.12.2026)
+Yazarkasa fiş limitini aşan sepette uyarı, gün sonunda fatura kesilecek satışların listesi. Dolar ve euro ile satış da bu sürümle geldi.
+
+## 0.13.0 (30.12.2026)
+Dolar ve euro ile satış: satış ekranındaki tuşu Döviz'e kaydırınca bütün sepet güncel kurla döviz görünür. Para üstü TL ya da döviz hesaplanır, kasadaki döviz ayrı izlenir.
+
 ## 0.12.0 (30.12.2026)
 Yedekten geri yükleme ve yeni bilgisayara taşıma eklendi. Güncelleme sırasında elektrik kesintisine karşı koruma. Bağlantı koparsa ödeme, alış, gider, sayım ve toplu zam iki kez yazılmaz. Disk ve saat uyarıları.
 
