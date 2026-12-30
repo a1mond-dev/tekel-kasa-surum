@@ -1,7 +1,10 @@
 # Sürümler
 
+## 0.15.1 (31.12.2026)
+Fatura bilgileri ekranına fatura türü (e-Arşiv / e-Fatura), ilçe, il ve fatura notu eklendi. Gün sonu listesi eksik bilgileri gösterir, satışın içinde faturaya yazılacak matrah ve KDV görünür.
+
 ## 0.15.0 (31.12.2026)
-Yazarkasa fiş limiti uyarısına Fatura bilgisi gir düğmesi eklendi: fatura türü (e-Arşiv / e-Fatura), ad ya da şirket adı, TC kimlik / vergi no, vergi dairesi, adres, ilçe, il, e-posta, telefon ve not kaydedilir, sonra ödemeye geçilir. Devam et satışı engellemez, Sepete dön sepete döndürür. Gün sonu listesi eksik bilgileri gösterir, satışın içinde matrah ve KDV görünür. Bilgiler sonradan da girilip düzeltilebilir.
+Yazarkasa fiş limiti uyarısına Fatura bilgisi gir düğmesi eklendi: ad ya da şirket adı, TC kimlik / vergi no, vergi dairesi, adres, telefon ve e-posta kaydedilir. Bilgiler gün sonu listesinde görünür, sonradan da girilip düzeltilebilir.
 
 ## 0.14.0 (30.12.2026)
 Yazarkasa fiş limitini aşan sepette uyarı, gün sonunda fatura kesilecek satışların listesi. Dolar ve euro ile satış da bu sürümle geldi.

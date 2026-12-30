@@ -1,6 +1,6 @@
 {
-  "surum": "0.15.0",
-  "ozet": "12e15ecdc9496cda6896a5f4be28b12585af641153436b36bc90277088fafdff",
-  "boy": 1749442,
-  "not": "Yazarkasa fiş limiti uyarısına Fatura bilgisi gir düğmesi eklendi: fatura türü (e-Arşiv / e-Fatura), ad ya da şirket adı, TC kimlik / vergi no, vergi dairesi, adres, ilçe, il, e-posta, telefon ve not kaydedilir, sonra ödemeye geçilir. Devam et satışı engellemez, Sepete dön sepete döndürür. Gün sonu listesi eksik bilgileri gösterir, satışın içinde matrah ve KDV görünür. Bilgiler sonradan da girilip düzeltilebilir."
+  "surum": "0.15.1",
+  "ozet": "6080ff531e580949502b8a4b3990a827e3e6874730a2c7bcc0a4f3608252edd6",
+  "boy": 1750188,
+  "not": "Fatura bilgileri ekranına fatura türü (e-Arşiv / e-Fatura), ilçe, il ve fatura notu eklendi. Gün sonu listesi eksik bilgileri gösterir, satışın içinde faturaya yazılacak matrah ve KDV görünür."
 }
