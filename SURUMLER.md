@@ -1,5 +1,8 @@
 # Sürümler
 
+## 0.19.0 (31.12.2026)
+Günü kapatırken kart cihazı ve Z raporu karşılaştırması, satış hızına göre sipariş listesi, kasiyerin kayıtsız barkodu fiyat yazarak satması, ikram ve kendi tüketim kaydı, stok 10 adedin altına inince uyarı
+
 ## 0.18.1 (31.12.2026)
 WhatsApp mesajları kaldırıldı. Yerine müşteri bilgi fişi geldi: son hareketler, güncel borç ve geciken tutar fiş yazıcısından çıkar; tahsilatta, satışta, müşteri kartından ya da gecikenlere topluca yazdırılır.
 
