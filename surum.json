@@ -1,6 +1,6 @@
 {
-  "surum": "0.17.0",
-  "ozet": "1cbb2ca137251705d3dcd1d6ef0679b57e43f7ed438495bb1e1dec6177e03a44",
-  "boy": 1764377,
-  "not": "Güvenlik ve veri koruma sürümü: PIN ve telefon şifresi denemeleri sınırlanır, satış ve para kayıtları mühürlenir (Ayarlar > Yedek > Kayıtları denetle), ikinci yedek her gün denetlenir, gün sonu e-postasına yedek ve kayıt durumu eklendi. Yanlış tahsilat iptal edilebilir, kasadan alınan para raporda ve e-postada görünür, ödeme penceresinde okutulan barkod tutar sayılmaz, aynı belge ikinci kez girilirken sorulur. Telefonda satış ekranı yeniden düzenlendi."
+  "surum": "0.18.0",
+  "ozet": "b2f7d28460d3a4daaf6d472fce88c7a6f9132e4d47de4d0105277c9c60a718a5",
+  "boy": 1769173,
+  "not": "Biten satışta yanlış basılan ödeme yöntemi düzeltilebilir (Ödemeyi düzelt). Tedarikçiye mal iadesi. Kasiyerin kasadan alabileceği paraya günlük sınır. WhatsApp'tan borç hatırlatma, hesap dökümü ve ödeme bilgisi; gecikenlere sırayla hatırlatma. İmzalı güncelleme altyapısı."
 }

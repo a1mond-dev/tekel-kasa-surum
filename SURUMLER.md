@@ -1,5 +1,8 @@
 # Sürümler
 
+## 0.18.0 (31.12.2026)
+Biten satışta yanlış basılan ödeme yöntemi düzeltilebilir (Ödemeyi düzelt). Tedarikçiye mal iadesi. Kasiyerin kasadan alabileceği paraya günlük sınır. WhatsApp'tan borç hatırlatma, hesap dökümü ve ödeme bilgisi; gecikenlere sırayla hatırlatma. İmzalı güncelleme altyapısı.
+
 ## 0.17.0 (31.12.2026)
 Güvenlik ve veri koruma sürümü: PIN ve telefon şifresi denemeleri sınırlanır, satış ve para kayıtları mühürlenir (Ayarlar > Yedek > Kayıtları denetle), ikinci yedek her gün denetlenir, gün sonu e-postasına yedek ve kayıt durumu eklendi. Yanlış tahsilat iptal edilebilir, kasadan alınan para raporda ve e-postada görünür, ödeme penceresinde okutulan barkod tutar sayılmaz, aynı belge ikinci kez girilirken sorulur. Telefonda satış ekranı yeniden düzenlendi.
 
