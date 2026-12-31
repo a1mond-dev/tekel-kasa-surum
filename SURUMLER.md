@@ -1,5 +1,8 @@
 # Sürümler
 
+## 0.22.0 (31.12.2026)
+Ürün girerken üretici sorulur; tanınan markayı program doldurur. Üreticiyi firmaya bağlayınca bütün ürünleri o firmanın sipariş listesine geçer. Eski ürünlerin üreticisi topluca doldurulabilir
+
 ## 0.21.0 (31.12.2026)
 Firmalar: adını ve haftada kaç sipariş verdiğinizi siz yazarsınız; ürün girerken üretici addan ve barkoddan bulunur, malını getiren firmaya bağlanır
 

@@ -1,6 +1,6 @@
 {
-  "surum": "0.21.0",
-  "ozet": "994dd53bec0c3cda31a5976143992149f215a241c412ea631c3ff9ec52857152",
-  "boy": 1782587,
-  "not": "Firmalar: adını ve haftada kaç sipariş verdiğinizi siz yazarsınız; ürün girerken üretici addan ve barkoddan bulunur, malını getiren firmaya bağlanır"
+  "surum": "0.22.0",
+  "ozet": "b00593bbeaf2699a7598b5b887907135da269d0aed9885e1dd95e2c7f079d52e",
+  "boy": 1784180,
+  "not": "Ürün girerken üretici sorulur; tanınan markayı program doldurur. Üreticiyi firmaya bağlayınca bütün ürünleri o firmanın sipariş listesine geçer. Eski ürünlerin üreticisi topluca doldurulabilir"
 }
