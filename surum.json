@@ -1,6 +1,6 @@
 {
-  "surum": "0.16.0",
-  "ozet": "6ad4555aadec74bf9d55072a0305b8618b6d3ede7fdcb6b792d21ccc38d39255",
-  "boy": 1753116,
-  "not": "Fatura takibi: faturası kesilen satış işaretlenip listeden düşer, kesilmeyenler ana sayfada ve sonraki günlerde hatırlatılır. Limit altındaki satışta da Fatura isteniyor düğmesiyle bilgi girilir. Fatura bilgileri müşteri kartında saklanır, aynı vergi numarası yazılınca hazır gelir. Tamamı iade edilen satış artık fatura beklemez."
+  "surum": "0.17.0",
+  "ozet": "1cbb2ca137251705d3dcd1d6ef0679b57e43f7ed438495bb1e1dec6177e03a44",
+  "boy": 1764377,
+  "not": "Güvenlik ve veri koruma sürümü: PIN ve telefon şifresi denemeleri sınırlanır, satış ve para kayıtları mühürlenir (Ayarlar > Yedek > Kayıtları denetle), ikinci yedek her gün denetlenir, gün sonu e-postasına yedek ve kayıt durumu eklendi. Yanlış tahsilat iptal edilebilir, kasadan alınan para raporda ve e-postada görünür, ödeme penceresinde okutulan barkod tutar sayılmaz, aynı belge ikinci kez girilirken sorulur. Telefonda satış ekranı yeniden düzenlendi."
 }

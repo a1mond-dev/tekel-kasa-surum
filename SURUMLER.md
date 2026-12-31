@@ -1,5 +1,8 @@
 # Sürümler
 
+## 0.17.0 (31.12.2026)
+Güvenlik ve veri koruma sürümü: PIN ve telefon şifresi denemeleri sınırlanır, satış ve para kayıtları mühürlenir (Ayarlar > Yedek > Kayıtları denetle), ikinci yedek her gün denetlenir, gün sonu e-postasına yedek ve kayıt durumu eklendi. Yanlış tahsilat iptal edilebilir, kasadan alınan para raporda ve e-postada görünür, ödeme penceresinde okutulan barkod tutar sayılmaz, aynı belge ikinci kez girilirken sorulur. Telefonda satış ekranı yeniden düzenlendi.
+
 ## 0.16.0 (31.12.2026)
 Fatura takibi: faturası kesilen satış işaretlenip listeden düşer, kesilmeyenler ana sayfada ve sonraki günlerde hatırlatılır. Limit altındaki satışta da Fatura isteniyor düğmesiyle bilgi girilir. Fatura bilgileri müşteri kartında saklanır, aynı vergi numarası yazılınca hazır gelir. Tamamı iade edilen satış artık fatura beklemez.
 
