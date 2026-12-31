@@ -1,6 +1,6 @@
 {
-  "surum": "0.24.0",
-  "ozet": "8354cece068c08ff3362211de3c06265e701e849be4f43dc25fdd52ce8d8d0c5",
-  "boy": 1790752,
-  "not": "Adet ya da fiyat yazıp hemen ödemeye geçince doğru tutar gelir. Sayı kutusuna okutulan barkod artık sayı sanılmaz, ürün sepete girer. Açık kalan ürün kartı başka yerde değişen fiyatı geri almaz. Sepet düğmeleri ve kart tutarı daha okunaklı."
+  "surum": "0.25.0",
+  "ozet": "79a02c28bcb44e555f4f03871d1ac03e14edffe8360ab98a867bbec62a11314c",
+  "boy": 1800057,
+  "not": "Barkodsuz ürün Ekle'ye basılmadan ödemeye geçilse de satışa girer. Son kullanma tarihi penceresine Fire yaz eklendi, fire geri alınabilir. Tarihi geçmiş mal siparişte sayılmaz. Eksi stok uyarısı. Sayımdan önceki internetsiz satış stoktan iki kez düşmez. Sipariş iki kez yazılmaz. Silinmiş hesaptaki borç yeniden görünür. Oturum bitince yazdıklarınız silinmez."
 }

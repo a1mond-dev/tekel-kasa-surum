@@ -1,5 +1,8 @@
 # Sürümler
 
+## 0.25.0 (01.01.2027)
+Barkodsuz ürün Ekle'ye basılmadan ödemeye geçilse de satışa girer. Son kullanma tarihi penceresine Fire yaz eklendi, fire geri alınabilir. Tarihi geçmiş mal siparişte sayılmaz. Eksi stok uyarısı. Sayımdan önceki internetsiz satış stoktan iki kez düşmez. Sipariş iki kez yazılmaz. Silinmiş hesaptaki borç yeniden görünür. Oturum bitince yazdıklarınız silinmez.
+
 ## 0.24.0 (31.12.2026)
 Adet ya da fiyat yazıp hemen ödemeye geçince doğru tutar gelir. Sayı kutusuna okutulan barkod artık sayı sanılmaz, ürün sepete girer. Açık kalan ürün kartı başka yerde değişen fiyatı geri almaz. Sepet düğmeleri ve kart tutarı daha okunaklı.
 
