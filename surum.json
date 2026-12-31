@@ -1,6 +1,6 @@
 {
-  "surum": "0.20.0",
-  "ozet": "69d60dc4290b49e2455b56ca6104240506efcaa401bb144a850cebc42f6ddebd",
-  "boy": 1776580,
-  "not": "Firma başına sipariş günleri: sipariş miktarı bir sonraki siparişin malı gelene kadar hesaplanır, sipariş günü Ana sayfa'da hatırlatılır"
+  "surum": "0.21.0",
+  "ozet": "994dd53bec0c3cda31a5976143992149f215a241c412ea631c3ff9ec52857152",
+  "boy": 1782587,
+  "not": "Firmalar: adını ve haftada kaç sipariş verdiğinizi siz yazarsınız; ürün girerken üretici addan ve barkoddan bulunur, malını getiren firmaya bağlanır"
 }

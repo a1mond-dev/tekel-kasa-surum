@@ -1,5 +1,8 @@
 # Sürümler
 
+## 0.21.0 (31.12.2026)
+Firmalar: adını ve haftada kaç sipariş verdiğinizi siz yazarsınız; ürün girerken üretici addan ve barkoddan bulunur, malını getiren firmaya bağlanır
+
 ## 0.20.0 (31.12.2026)
 Firma başına sipariş günleri: sipariş miktarı bir sonraki siparişin malı gelene kadar hesaplanır, sipariş günü Ana sayfa'da hatırlatılır
 
