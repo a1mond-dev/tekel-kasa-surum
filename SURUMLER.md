@@ -1,5 +1,8 @@
 # Sürümler
 
+## 0.18.1 (31.12.2026)
+WhatsApp mesajları kaldırıldı. Yerine müşteri bilgi fişi geldi: son hareketler, güncel borç ve geciken tutar fiş yazıcısından çıkar; tahsilatta, satışta, müşteri kartından ya da gecikenlere topluca yazdırılır.
+
 ## 0.18.0 (31.12.2026)
 Biten satışta yanlış basılan ödeme yöntemi düzeltilebilir (Ödemeyi düzelt). Tedarikçiye mal iadesi. Kasiyerin kasadan alabileceği paraya günlük sınır. WhatsApp'tan borç hatırlatma, hesap dökümü ve ödeme bilgisi; gecikenlere sırayla hatırlatma. İmzalı güncelleme altyapısı.
 

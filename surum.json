@@ -1,6 +1,6 @@
 {
-  "surum": "0.18.0",
-  "ozet": "b2f7d28460d3a4daaf6d472fce88c7a6f9132e4d47de4d0105277c9c60a718a5",
-  "boy": 1769173,
-  "not": "Biten satışta yanlış basılan ödeme yöntemi düzeltilebilir (Ödemeyi düzelt). Tedarikçiye mal iadesi. Kasiyerin kasadan alabileceği paraya günlük sınır. WhatsApp'tan borç hatırlatma, hesap dökümü ve ödeme bilgisi; gecikenlere sırayla hatırlatma. İmzalı güncelleme altyapısı."
+  "surum": "0.18.1",
+  "ozet": "395dc27d064ffbde5654eb0d8e0bf8f49d2a80a418e9690f77e499e17cf87e81",
+  "boy": 1767450,
+  "not": "WhatsApp mesajları kaldırıldı. Yerine müşteri bilgi fişi geldi: son hareketler, güncel borç ve geciken tutar fiş yazıcısından çıkar; tahsilatta, satışta, müşteri kartından ya da gecikenlere topluca yazdırılır."
 }
