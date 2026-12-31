@@ -1,6 +1,6 @@
 {
-  "surum": "0.22.0",
-  "ozet": "b00593bbeaf2699a7598b5b887907135da269d0aed9885e1dd95e2c7f079d52e",
-  "boy": 1784180,
-  "not": "Ürün girerken üretici sorulur; tanınan markayı program doldurur. Üreticiyi firmaya bağlayınca bütün ürünleri o firmanın sipariş listesine geçer. Eski ürünlerin üreticisi topluca doldurulabilir"
+  "surum": "0.23.0",
+  "ozet": "3d5db8357d8aef4b76740c33b2b6a0242f053ec2af0de03f1881bf6c08517f68",
+  "boy": 1787828,
+  "not": "Sipariş verildi düğmesi ve yoldaki mal, azalan ürün sipariş listesinde, faturada firma seçimi, Excel'den marka alma, üreticiye göre süzme; yanlış tanınan markalar düzeltildi"
 }

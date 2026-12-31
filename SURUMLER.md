@@ -1,5 +1,8 @@
 # Sürümler
 
+## 0.23.0 (31.12.2026)
+Sipariş verildi düğmesi ve yoldaki mal, azalan ürün sipariş listesinde, faturada firma seçimi, Excel'den marka alma, üreticiye göre süzme; yanlış tanınan markalar düzeltildi
+
 ## 0.22.0 (31.12.2026)
 Ürün girerken üretici sorulur; tanınan markayı program doldurur. Üreticiyi firmaya bağlayınca bütün ürünleri o firmanın sipariş listesine geçer. Eski ürünlerin üreticisi topluca doldurulabilir
 
