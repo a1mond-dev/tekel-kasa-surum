@@ -1,5 +1,8 @@
 # Sürümler
 
+## 0.20.0 (31.12.2026)
+Firma başına sipariş günleri: sipariş miktarı bir sonraki siparişin malı gelene kadar hesaplanır, sipariş günü Ana sayfa'da hatırlatılır
+
 ## 0.19.0 (31.12.2026)
 Günü kapatırken kart cihazı ve Z raporu karşılaştırması, satış hızına göre sipariş listesi, kasiyerin kayıtsız barkodu fiyat yazarak satması, ikram ve kendi tüketim kaydı, stok 10 adedin altına inince uyarı
 

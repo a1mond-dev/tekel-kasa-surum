@@ -1,6 +1,6 @@
 {
-  "surum": "0.19.0",
-  "ozet": "740aa3b17412ff88c8b12a94171272dda477203d7029f6264ad601489be61fdd",
-  "boy": 1774661,
-  "not": "Günü kapatırken kart cihazı ve Z raporu karşılaştırması, satış hızına göre sipariş listesi, kasiyerin kayıtsız barkodu fiyat yazarak satması, ikram ve kendi tüketim kaydı, stok 10 adedin altına inince uyarı"
+  "surum": "0.20.0",
+  "ozet": "69d60dc4290b49e2455b56ca6104240506efcaa401bb144a850cebc42f6ddebd",
+  "boy": 1776580,
+  "not": "Firma başına sipariş günleri: sipariş miktarı bir sonraki siparişin malı gelene kadar hesaplanır, sipariş günü Ana sayfa'da hatırlatılır"
 }
