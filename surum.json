@@ -1,6 +1,6 @@
 {
-  "surum": "0.23.0",
-  "ozet": "3d5db8357d8aef4b76740c33b2b6a0242f053ec2af0de03f1881bf6c08517f68",
-  "boy": 1787828,
-  "not": "Sipariş verildi düğmesi ve yoldaki mal, azalan ürün sipariş listesinde, faturada firma seçimi, Excel'den marka alma, üreticiye göre süzme; yanlış tanınan markalar düzeltildi"
+  "surum": "0.24.0",
+  "ozet": "8354cece068c08ff3362211de3c06265e701e849be4f43dc25fdd52ce8d8d0c5",
+  "boy": 1790752,
+  "not": "Adet ya da fiyat yazıp hemen ödemeye geçince doğru tutar gelir. Sayı kutusuna okutulan barkod artık sayı sanılmaz, ürün sepete girer. Açık kalan ürün kartı başka yerde değişen fiyatı geri almaz. Sepet düğmeleri ve kart tutarı daha okunaklı."
 }

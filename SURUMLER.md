@@ -1,5 +1,8 @@
 # Sürümler
 
+## 0.24.0 (31.12.2026)
+Adet ya da fiyat yazıp hemen ödemeye geçince doğru tutar gelir. Sayı kutusuna okutulan barkod artık sayı sanılmaz, ürün sepete girer. Açık kalan ürün kartı başka yerde değişen fiyatı geri almaz. Sepet düğmeleri ve kart tutarı daha okunaklı.
+
 ## 0.23.0 (31.12.2026)
 Sipariş verildi düğmesi ve yoldaki mal, azalan ürün sipariş listesinde, faturada firma seçimi, Excel'den marka alma, üreticiye göre süzme; yanlış tanınan markalar düzeltildi
 
