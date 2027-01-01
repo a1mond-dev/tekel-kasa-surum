@@ -1,5 +1,8 @@
 # Sürümler
 
+## 0.26.0 (01.01.2027)
+Telefon ve tablette herkes kendi adı ve PIN'iyle girer, kasiyer yalnız kasiyer yetkisindedir; kaybolan cihaz Ayarlar'dan çıkarılır. Üreticiye, firmaya ya da kategoriye toplu zam: önce eski ve yeni fiyatlar görünür, sonra geri alınabilir. Telefonda ödeme düğmeleri hep görünür. Çok satan ürün aramada üstte. Kayıtsız barkodda ses. Mal gelince siparişi getirme, firma raporu ve satılmayan ürünler.
+
 ## 0.25.0 (01.01.2027)
 Barkodsuz ürün Ekle'ye basılmadan ödemeye geçilse de satışa girer. Son kullanma tarihi penceresine Fire yaz eklendi, fire geri alınabilir. Tarihi geçmiş mal siparişte sayılmaz. Eksi stok uyarısı. Sayımdan önceki internetsiz satış stoktan iki kez düşmez. Sipariş iki kez yazılmaz. Silinmiş hesaptaki borç yeniden görünür. Oturum bitince yazdıklarınız silinmez.
 
