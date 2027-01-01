@@ -1,8 +1,8 @@
 # SoftBY Akıllı Kasa ve Stok Programı
 
-Tekel bayi, büfe ve marketler için kasa, stok ve veresiye programı. Güncel sürüm: **0.31.0** (01.01.2027)
+Tekel bayi, büfe ve marketler için kasa, stok ve veresiye programı. Güncel sürüm: **0.32.0** (01.01.2027)
 
-## [Kurulum dosyasını indir (TekelKasa-Kurulum.zip, 36 MB)](https://github.com/a1mond-dev/tekel-kasa-surum/raw/main/TekelKasa-Kurulum.zip)
+## [Kurulum dosyasını indir (TekelKasa-Kurulum.zip, 37 MB)](https://github.com/a1mond-dev/tekel-kasa-surum/raw/main/TekelKasa-Kurulum.zip)
 
 Yukarıdaki bağlantı her zaman son sürümü indirir. Listedeki `TekelKasa-0.x.x.zip` dosyaları kurulum için değildir, programın kendi güncellemesi içindir.
 
@@ -16,7 +16,7 @@ Windows 10 ya da 11 (64 bit) ve internet gerekir. İki yol vardır, sonuç aynı
 cmd /c "md C:\TekelKasa & curl -fLo "%TEMP%\k.zip" https://github.com/a1mond-dev/tekel-kasa-surum/raw/main/TekelKasa-Kurulum.zip && tar -xf "%TEMP%\k.zip" -C C:\TekelKasa --strip-components 1 && C:\TekelKasa\node.exe C:\TekelKasa\kasa.js || pause"
 ```
 
-2. Siyah pencerede indirme ilerler (yaklaşık 36 MB), bitince kasa kendiliğinden açılır. İşletme adını, adınızı ve bir PIN yazın. **PIN'i unutmayın.** İçeri girince ya ikinci bir yönetici ekleyin (Ayarlar → Kullanıcılar) ya da **Ayarlar → Kurtarma kodu oluştur** deyip kodu evde saklayın; ikisi de yoksa unutulan PIN açılamaz.
+2. Siyah pencerede indirme ilerler (yaklaşık 37 MB), bitince kasa kendiliğinden açılır. İşletme adını, adınızı ve bir PIN yazın. **PIN'i unutmayın.** İçeri girince ya ikinci bir yönetici ekleyin (Ayarlar → Kullanıcılar) ya da **Ayarlar → Kurtarma kodu oluştur** deyip kodu evde saklayın; ikisi de yoksa unutulan PIN açılamaz.
 3. Masaüstüne ve Başlat menüsüne **SoftBY** simgesi eklenir. Bundan sonra kasa Windows açılınca arka planda kendiliğinden başlar, simge penceresini açar.
 
 Siyah pencerede hata yazıp beklerse ikinci yolu kullanın. Bu satır ilk kurulum içindir; program kuruluysa **Güncelleme** bölümüne bakın.

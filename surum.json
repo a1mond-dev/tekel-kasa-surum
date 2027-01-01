@@ -1,6 +1,6 @@
 {
-  "surum": "0.31.0",
-  "ozet": "3131fd8323ac93dabdf17b3c4c1c7d509a0681c97af48a207b8be4356f087c3f",
-  "boy": 1869381,
-  "not": "Alış fiyatının altında satışta onay istenir, onaysız satış kaydedilmez. Faturada kâr yüzdenize göre satış fiyatı önerisi"
+  "surum": "0.32.0",
+  "ozet": "e2f9c41bf786d02b6d8f2490a84b90cb67d6ed71b77ff21bebd27803b31ff53a",
+  "boy": 2324576,
+  "not": "Telefonda barkod okutma yenilendi: her zaman arka kamera açılır; yan, eğik, küçük ve biraz bulanık barkod da okunur. Sayımda ürünü kaydedince kamera sıradaki ürün için kendisi açılır, birden çok telefonla aynı anda sayılır.\nElle yazılan barkodun yanında Tamam düğmesi. Sayfalar arasında geri ve ileri düğmeleri; telefonun geri tuşu da çalışır.\nÜrünler, Diğer işlemler menüsü artık yeşil alanın altında kalmaz.\nFirma, banka, senet ve çek için ödeme günü hatırlatması: bir kez, her hafta, iki haftada bir ya da her ay.\nGün sonunda ve vardiya devrinde parayı banknot banknot sayma."
 }

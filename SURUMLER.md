@@ -1,5 +1,12 @@
 # Sürümler
 
+## 0.32.0 (01.01.2027)
+Telefonda barkod okutma yenilendi: her zaman arka kamera açılır; yan, eğik, küçük ve biraz bulanık barkod da okunur. Sayımda ürünü kaydedince kamera sıradaki ürün için kendisi açılır, birden çok telefonla aynı anda sayılır.
+Elle yazılan barkodun yanında Tamam düğmesi. Sayfalar arasında geri ve ileri düğmeleri; telefonun geri tuşu da çalışır.
+Ürünler, Diğer işlemler menüsü artık yeşil alanın altında kalmaz.
+Firma, banka, senet ve çek için ödeme günü hatırlatması: bir kez, her hafta, iki haftada bir ya da her ay.
+Gün sonunda ve vardiya devrinde parayı banknot banknot sayma.
+
 ## 0.31.0 (01.01.2027)
 Alış fiyatının altında satışta onay istenir, onaysız satış kaydedilmez. Faturada kâr yüzdenize göre satış fiyatı önerisi
 
