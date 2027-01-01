@@ -1,6 +1,6 @@
 {
-  "surum": "0.30.0",
-  "ozet": "eda740b5b3354b8a8c7eee1763775fd1024439cfa65abd197508cae6b48495b1",
-  "boy": 1866457,
-  "not": "Fatura yüklerken ürünün adı faturadaki gibi yapılabilir, barkodu ve stoğu aynı kalır. Excel'den ürün alırken kayıtlı ürünlerin adı, KDV'si ve fiyatları korunabilir. Telefonda öneri listesine çok hızlı dokununca yanlışlıkla yeni sepet açılması düzeltildi."
+  "surum": "0.31.0",
+  "ozet": "3131fd8323ac93dabdf17b3c4c1c7d509a0681c97af48a207b8be4356f087c3f",
+  "boy": 1869381,
+  "not": "Alış fiyatının altında satışta onay istenir, onaysız satış kaydedilmez. Faturada kâr yüzdenize göre satış fiyatı önerisi"
 }

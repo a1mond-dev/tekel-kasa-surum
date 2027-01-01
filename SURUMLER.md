@@ -1,5 +1,8 @@
 # Sürümler
 
+## 0.31.0 (01.01.2027)
+Alış fiyatının altında satışta onay istenir, onaysız satış kaydedilmez. Faturada kâr yüzdenize göre satış fiyatı önerisi
+
 ## 0.30.0 (01.01.2027)
 Fatura yüklerken ürünün adı faturadaki gibi yapılabilir, barkodu ve stoğu aynı kalır. Excel'den ürün alırken kayıtlı ürünlerin adı, KDV'si ve fiyatları korunabilir. Telefonda öneri listesine çok hızlı dokununca yanlışlıkla yeni sepet açılması düzeltildi.
 
