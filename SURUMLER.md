@@ -1,5 +1,8 @@
 # Sürümler
 
+## 0.30.0 (01.01.2027)
+Fatura yüklerken ürünün adı faturadaki gibi yapılabilir, barkodu ve stoğu aynı kalır. Excel'den ürün alırken kayıtlı ürünlerin adı, KDV'si ve fiyatları korunabilir. Telefonda öneri listesine çok hızlı dokununca yanlışlıkla yeni sepet açılması düzeltildi.
+
 ## 0.29.0 (01.01.2027)
 Telefon kamerası: telefonun kendi okuyucusu çalışmazsa programınki okur; karekod uyarısı, kamera değiştirme ve fotoğraftan okuma. Telefonda menü yeniden sağa sola kaydırılır. Bilgisayarın saati değişirse stok ve vardiya şaşmaz. Telefonda yönetici onayında 10 yanlış PIN cihazı çıkarır.
 

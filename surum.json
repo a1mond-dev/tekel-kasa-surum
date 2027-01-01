@@ -1,6 +1,6 @@
 {
-  "surum": "0.29.0",
-  "ozet": "85ff0ad94d856ee07f929d522e57b3ae9e923e1d87dd81dc714fbafb4beae923",
-  "boy": 1865633,
-  "not": "Telefon kamerası: telefonun kendi okuyucusu çalışmazsa programınki okur; karekod uyarısı, kamera değiştirme ve fotoğraftan okuma. Telefonda menü yeniden sağa sola kaydırılır. Bilgisayarın saati değişirse stok ve vardiya şaşmaz. Telefonda yönetici onayında 10 yanlış PIN cihazı çıkarır."
+  "surum": "0.30.0",
+  "ozet": "eda740b5b3354b8a8c7eee1763775fd1024439cfa65abd197508cae6b48495b1",
+  "boy": 1866457,
+  "not": "Fatura yüklerken ürünün adı faturadaki gibi yapılabilir, barkodu ve stoğu aynı kalır. Excel'den ürün alırken kayıtlı ürünlerin adı, KDV'si ve fiyatları korunabilir. Telefonda öneri listesine çok hızlı dokununca yanlışlıkla yeni sepet açılması düzeltildi."
 }
