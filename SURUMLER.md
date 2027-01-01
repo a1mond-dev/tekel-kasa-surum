@@ -1,5 +1,8 @@
 # Sürümler
 
+## 0.28.0 (01.01.2027)
+Vardiya devri: kasiyer değişirken kasadaki para sayılır, devralan PIN'iyle onaylar, her vardiyanın farkı ayrı görünür. Yönetici onayı: kasiyerin yapamadığı iade, iptal ve ödeme düzeltmesine yönetici aynı ekranda kendi PIN'iyle izin verir. Kasada açık ikinci sekme, kişi değişince kendini yeniler.
+
 ## 0.27.0 (01.01.2027)
 Satıştan sonra hep boş sepet açılır, bekletilen sepet üstte durur. Faturada işaretlenmeyen satırlar sorulur. Mal alışında satış fiyatı ve kâr görünür. Hızlı girişte alkol ve sigaranın kategorisi kendiliğinden gelir. Fiyat gör (F6). Günü kapatınca yazdırılabilen gün özeti. Girişte ad düğmeleri. Yönetici PIN'i unutulursa kurtarma kodu. Kırılan ürünü satış ekranından düşme. Saat ve yedek uyarıları.
 

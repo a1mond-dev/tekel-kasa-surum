@@ -1,6 +1,6 @@
 {
-  "surum": "0.27.0",
-  "ozet": "3eceb373fb7557b7e5bf4123cfab9afff95e898ab4acaa092381a4821f5a92ca",
-  "boy": 1832282,
-  "not": "Satıştan sonra hep boş sepet açılır, bekletilen sepet üstte durur. Faturada işaretlenmeyen satırlar sorulur. Mal alışında satış fiyatı ve kâr görünür. Hızlı girişte alkol ve sigaranın kategorisi kendiliğinden gelir. Fiyat gör (F6). Günü kapatınca yazdırılabilen gün özeti. Girişte ad düğmeleri. Yönetici PIN'i unutulursa kurtarma kodu. Kırılan ürünü satış ekranından düşme. Saat ve yedek uyarıları."
+  "surum": "0.28.0",
+  "ozet": "59ccfa59a40bbc32564805a90f0a41796c6f6693f00e377e63e2dee7e98aca5b",
+  "boy": 1841096,
+  "not": "Vardiya devri: kasiyer değişirken kasadaki para sayılır, devralan PIN'iyle onaylar, her vardiyanın farkı ayrı görünür. Yönetici onayı: kasiyerin yapamadığı iade, iptal ve ödeme düzeltmesine yönetici aynı ekranda kendi PIN'iyle izin verir. Kasada açık ikinci sekme, kişi değişince kendini yeniler."
 }
