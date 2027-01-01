@@ -1,5 +1,8 @@
 # Sürümler
 
+## 0.29.0 (01.01.2027)
+Telefon kamerası: telefonun kendi okuyucusu çalışmazsa programınki okur; karekod uyarısı, kamera değiştirme ve fotoğraftan okuma. Telefonda menü yeniden sağa sola kaydırılır. Bilgisayarın saati değişirse stok ve vardiya şaşmaz. Telefonda yönetici onayında 10 yanlış PIN cihazı çıkarır.
+
 ## 0.28.0 (01.01.2027)
 Vardiya devri: kasiyer değişirken kasadaki para sayılır, devralan PIN'iyle onaylar, her vardiyanın farkı ayrı görünür. Yönetici onayı: kasiyerin yapamadığı iade, iptal ve ödeme düzeltmesine yönetici aynı ekranda kendi PIN'iyle izin verir. Kasada açık ikinci sekme, kişi değişince kendini yeniler.
 

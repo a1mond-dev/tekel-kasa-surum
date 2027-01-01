@@ -1,6 +1,6 @@
 {
-  "surum": "0.28.0",
-  "ozet": "59ccfa59a40bbc32564805a90f0a41796c6f6693f00e377e63e2dee7e98aca5b",
-  "boy": 1841096,
-  "not": "Vardiya devri: kasiyer değişirken kasadaki para sayılır, devralan PIN'iyle onaylar, her vardiyanın farkı ayrı görünür. Yönetici onayı: kasiyerin yapamadığı iade, iptal ve ödeme düzeltmesine yönetici aynı ekranda kendi PIN'iyle izin verir. Kasada açık ikinci sekme, kişi değişince kendini yeniler."
+  "surum": "0.29.0",
+  "ozet": "85ff0ad94d856ee07f929d522e57b3ae9e923e1d87dd81dc714fbafb4beae923",
+  "boy": 1865633,
+  "not": "Telefon kamerası: telefonun kendi okuyucusu çalışmazsa programınki okur; karekod uyarısı, kamera değiştirme ve fotoğraftan okuma. Telefonda menü yeniden sağa sola kaydırılır. Bilgisayarın saati değişirse stok ve vardiya şaşmaz. Telefonda yönetici onayında 10 yanlış PIN cihazı çıkarır."
 }
