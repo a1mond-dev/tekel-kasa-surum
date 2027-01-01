@@ -1,6 +1,6 @@
 {
-  "surum": "0.26.0",
-  "ozet": "6115adb03fbd63465bf7ebc2b3d5194df3d41ae61731a38bca112892aa469d9c",
-  "boy": 1818702,
-  "not": "Telefon ve tablette herkes kendi adı ve PIN'iyle girer, kasiyer yalnız kasiyer yetkisindedir; kaybolan cihaz Ayarlar'dan çıkarılır. Üreticiye, firmaya ya da kategoriye toplu zam: önce eski ve yeni fiyatlar görünür, sonra geri alınabilir. Telefonda ödeme düğmeleri hep görünür. Çok satan ürün aramada üstte. Kayıtsız barkodda ses. Mal gelince siparişi getirme, firma raporu ve satılmayan ürünler."
+  "surum": "0.27.0",
+  "ozet": "3eceb373fb7557b7e5bf4123cfab9afff95e898ab4acaa092381a4821f5a92ca",
+  "boy": 1832282,
+  "not": "Satıştan sonra hep boş sepet açılır, bekletilen sepet üstte durur. Faturada işaretlenmeyen satırlar sorulur. Mal alışında satış fiyatı ve kâr görünür. Hızlı girişte alkol ve sigaranın kategorisi kendiliğinden gelir. Fiyat gör (F6). Günü kapatınca yazdırılabilen gün özeti. Girişte ad düğmeleri. Yönetici PIN'i unutulursa kurtarma kodu. Kırılan ürünü satış ekranından düşme. Saat ve yedek uyarıları."
 }

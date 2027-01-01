@@ -1,5 +1,8 @@
 # Sürümler
 
+## 0.27.0 (01.01.2027)
+Satıştan sonra hep boş sepet açılır, bekletilen sepet üstte durur. Faturada işaretlenmeyen satırlar sorulur. Mal alışında satış fiyatı ve kâr görünür. Hızlı girişte alkol ve sigaranın kategorisi kendiliğinden gelir. Fiyat gör (F6). Günü kapatınca yazdırılabilen gün özeti. Girişte ad düğmeleri. Yönetici PIN'i unutulursa kurtarma kodu. Kırılan ürünü satış ekranından düşme. Saat ve yedek uyarıları.
+
 ## 0.26.0 (01.01.2027)
 Telefon ve tablette herkes kendi adı ve PIN'iyle girer, kasiyer yalnız kasiyer yetkisindedir; kaybolan cihaz Ayarlar'dan çıkarılır. Üreticiye, firmaya ya da kategoriye toplu zam: önce eski ve yeni fiyatlar görünür, sonra geri alınabilir. Telefonda ödeme düğmeleri hep görünür. Çok satan ürün aramada üstte. Kayıtsız barkodda ses. Mal gelince siparişi getirme, firma raporu ve satılmayan ürünler.
 
