@@ -1,5 +1,9 @@
 # Sürümler
 
+## 0.32.1 (02.01.2027)
+Telefonda barkod okutma güçlendirildi: kamera yakınlaştırılmış açılır, canlı görüntüden okunamazsa destekleyen telefon kendisi fotoğraf çekip okur. Yavaş bağlantıda barkod okuyucu yarım inmez.
+Kasa güncellenince telefonda ve tablette açık duran sayfa kendini yeniler; sepet durur.
+
 ## 0.32.0 (01.01.2027)
 Telefonda barkod okutma yenilendi: her zaman arka kamera açılır; yan, eğik, küçük ve biraz bulanık barkod da okunur. Sayımda ürünü kaydedince kamera sıradaki ürün için kendisi açılır, birden çok telefonla aynı anda sayılır.
 Elle yazılan barkodun yanında Tamam düğmesi. Sayfalar arasında geri ve ileri düğmeleri; telefonun geri tuşu da çalışır.
