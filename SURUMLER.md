@@ -1,5 +1,9 @@
 # Sürümler
 
+## 0.33.0 (02.01.2027)
+Menüde Tedarikçiler sayfası: borçlar, son alış, son ödeme ve ödeme günü bir arada; listeden ödeme yapılır. Ana sayfadaki Tedarikçi borcu ve Müşteri alacağı kutularına basılınca sayfası açılır.
+Tedarikçi kartında temsilci, sevkiyatçı, yönetici ve muhasebe kişileri ile IBAN bilgileri. Ödeme yaparken IBAN görünür ve kopyalanır.
+
 ## 0.32.1 (02.01.2027)
 Telefonda barkod okutma güçlendirildi: kamera yakınlaştırılmış açılır, canlı görüntüden okunamazsa destekleyen telefon kendisi fotoğraf çekip okur. Yavaş bağlantıda barkod okuyucu yarım inmez.
 Kasa güncellenince telefonda ve tablette açık duran sayfa kendini yeniler; sepet durur.

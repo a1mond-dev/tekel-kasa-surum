@@ -1,6 +1,6 @@
 {
-  "surum": "0.32.1",
-  "ozet": "5d72bc3b3c2fdbcd6c2aa4aa133946958be989136de7b50e3caf4f3340c47964",
-  "boy": 2325837,
-  "not": "Telefonda barkod okutma güçlendirildi: kamera yakınlaştırılmış açılır, canlı görüntüden okunamazsa destekleyen telefon kendisi fotoğraf çekip okur. Yavaş bağlantıda barkod okuyucu yarım inmez.\nKasa güncellenince telefonda ve tablette açık duran sayfa kendini yeniler; sepet durur."
+  "surum": "0.33.0",
+  "ozet": "bac476b781cc7cb0e2082fc96d1ec9f8a18a3f1878c557fd72dc1dbf7294bc77",
+  "boy": 2330255,
+  "not": "Menüde Tedarikçiler sayfası: borçlar, son alış, son ödeme ve ödeme günü bir arada; listeden ödeme yapılır. Ana sayfadaki Tedarikçi borcu ve Müşteri alacağı kutularına basılınca sayfası açılır.\nTedarikçi kartında temsilci, sevkiyatçı, yönetici ve muhasebe kişileri ile IBAN bilgileri. Ödeme yaparken IBAN görünür ve kopyalanır."
 }
