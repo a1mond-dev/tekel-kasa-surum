@@ -1,5 +1,9 @@
 # Sürümler
 
+## 0.34.1 (02.01.2027)
+Raporlarda Kart ve banka komisyonu kutusu: kartla alınan para, bankanın kestiği komisyon ve hesabınıza geçecek tutar.
+Satış ayrıntısında yönetici o satışın alışını, kart komisyonunu ve kalan kazancı görür.
+
 ## 0.34.0 (02.01.2027)
 Ana sayfada Net kâr kutusu: giderler ve kart komisyonu düşülmüş kâr. Basınca hesabın dökümü açılır, aylık da bakılır.
 Raporda alış fiyatı olmayan satışların tutarı yazar, bu ürünler Alışı yok diye işaretlenir.

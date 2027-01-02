@@ -1,6 +1,6 @@
 {
-  "surum": "0.34.0",
-  "ozet": "6399d280f04b8e057ea4b0766f526e29d2abe8ef7e6e0038cacbe325dbe0ff76",
-  "boy": 2332816,
-  "not": "Ana sayfada Net kâr kutusu: giderler ve kart komisyonu düşülmüş kâr. Basınca hesabın dökümü açılır, aylık da bakılır.\nRaporda alış fiyatı olmayan satışların tutarı yazar, bu ürünler Alışı yok diye işaretlenir."
+  "surum": "0.34.1",
+  "ozet": "fa12bc7e9479f61416e96c88820882b57c442aa3e838536d04cb7e4038a57a48",
+  "boy": 2333649,
+  "not": "Raporlarda Kart ve banka komisyonu kutusu: kartla alınan para, bankanın kestiği komisyon ve hesabınıza geçecek tutar.\nSatış ayrıntısında yönetici o satışın alışını, kart komisyonunu ve kalan kazancı görür."
 }
