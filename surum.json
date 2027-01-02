@@ -1,6 +1,6 @@
 {
-  "surum": "0.36.1",
-  "ozet": "e31677b35acb8acd3baee140de4150fe2be9378e809a94cd3f5ffbb5b44ab291",
-  "boy": 2337301,
-  "not": "Yöneticinin Cari / Veresiye ekranındaki Tedarikçi düğmesi kaldırıldı; tedarikçiler menüdeki Tedarikçiler sayfasında."
+  "surum": "0.37.0",
+  "ozet": "168ab40294ea9a61dcdae8d098e344da7a13673f98d91015746e6ee3dcb6246f",
+  "boy": 2349319,
+  "not": "Personel hesabı: çalışan aldığı ürünü kendi PIN'iyle hesabına yazar, borcu birikir, maaştan kesilebilir. Günlük kısa sayım: program her gün 10 ürün seçer, sistemdeki adet görünmeden sayılır, eksik aynı gün yöneticiye çıkar."
 }

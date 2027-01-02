@@ -1,5 +1,8 @@
 # Sürümler
 
+## 0.37.0 (02.01.2027)
+Personel hesabı: çalışan aldığı ürünü kendi PIN'iyle hesabına yazar, borcu birikir, maaştan kesilebilir. Günlük kısa sayım: program her gün 10 ürün seçer, sistemdeki adet görünmeden sayılır, eksik aynı gün yöneticiye çıkar.
+
 ## 0.36.1 (02.01.2027)
 Yöneticinin Cari / Veresiye ekranındaki Tedarikçi düğmesi kaldırıldı; tedarikçiler menüdeki Tedarikçiler sayfasında.
 
