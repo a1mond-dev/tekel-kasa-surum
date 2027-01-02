@@ -1,6 +1,6 @@
 {
-  "surum": "0.33.1",
-  "ozet": "af66cb8d5fcbfe5185933ecf3d4e8fb15b72b6aa28a14cc8970f3e69467a2f06",
-  "boy": 2332024,
-  "not": "İndirim yaparken önce tutar ya da yüzde seçilir, sonra yalnız sayı yazılır; hazır düğmeler var ve yeni toplam hemen görünür.\nAna sayfadaki bütün kutular basılınca ilgili ayrıntı sayfasını açar. Raporlardaki satış listesi ödeme türüne göre süzülür."
+  "surum": "0.34.0",
+  "ozet": "6399d280f04b8e057ea4b0766f526e29d2abe8ef7e6e0038cacbe325dbe0ff76",
+  "boy": 2332816,
+  "not": "Ana sayfada Net kâr kutusu: giderler ve kart komisyonu düşülmüş kâr. Basınca hesabın dökümü açılır, aylık da bakılır.\nRaporda alış fiyatı olmayan satışların tutarı yazar, bu ürünler Alışı yok diye işaretlenir."
 }

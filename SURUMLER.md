@@ -1,5 +1,9 @@
 # Sürümler
 
+## 0.34.0 (02.01.2027)
+Ana sayfada Net kâr kutusu: giderler ve kart komisyonu düşülmüş kâr. Basınca hesabın dökümü açılır, aylık da bakılır.
+Raporda alış fiyatı olmayan satışların tutarı yazar, bu ürünler Alışı yok diye işaretlenir.
+
 ## 0.33.1 (02.01.2027)
 İndirim yaparken önce tutar ya da yüzde seçilir, sonra yalnız sayı yazılır; hazır düğmeler var ve yeni toplam hemen görünür.
 Ana sayfadaki bütün kutular basılınca ilgili ayrıntı sayfasını açar. Raporlardaki satış listesi ödeme türüne göre süzülür.
