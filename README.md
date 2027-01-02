@@ -1,6 +1,6 @@
 # SoftBY Akıllı Kasa ve Stok Programı
 
-Tekel bayi, büfe ve marketler için kasa, stok ve veresiye programı. Güncel sürüm: **0.35.0** (02.01.2027)
+Tekel bayi, büfe ve marketler için kasa, stok ve veresiye programı. Güncel sürüm: **0.36.0** (02.01.2027)
 
 ## [Kurulum dosyasını indir (TekelKasa-Kurulum.zip, 37 MB)](https://github.com/a1mond-dev/tekel-kasa-surum/raw/main/TekelKasa-Kurulum.zip)
 

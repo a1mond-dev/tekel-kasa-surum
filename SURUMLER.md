@@ -1,5 +1,8 @@
 # Sürümler
 
+## 0.36.0 (02.01.2027)
+Raporlar dört bölüme ayrıldı: Özet, Ürünler, Satışlar, Gün sonları. Telefonda Ürünler, Kasa ve Cari ekranlarındaki düğmeler Süzgeç ve İşlemler altında toplandı.
+
 ## 0.35.0 (02.01.2027)
 Tahmini kâr: alış fiyatı yazılmamış ürünler için kâr yüzdesi yazın, gerçeğe yakın kâr ana sayfada, raporda ve gün sonu e-postasında ayrıca görünür.
 Kasada olandan fazla nakit çıkışı yazılırsa ve aynı adla ikinci müşteri ya da firma açılırsa program sorar.
