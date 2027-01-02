@@ -1,5 +1,8 @@
 # Sürümler
 
+## 0.36.1 (02.01.2027)
+Yöneticinin Cari / Veresiye ekranındaki Tedarikçi düğmesi kaldırıldı; tedarikçiler menüdeki Tedarikçiler sayfasında.
+
 ## 0.36.0 (02.01.2027)
 Raporlar dört bölüme ayrıldı: Özet, Ürünler, Satışlar, Gün sonları. Telefonda Ürünler, Kasa ve Cari ekranlarındaki düğmeler Süzgeç ve İşlemler altında toplandı.
 

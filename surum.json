@@ -1,6 +1,6 @@
 {
-  "surum": "0.36.0",
-  "ozet": "81b4c9e4a98e0a688458b7c68c41aa6399473ccea84af4629cc07ab98c33e355",
-  "boy": 2337238,
-  "not": "Raporlar dört bölüme ayrıldı: Özet, Ürünler, Satışlar, Gün sonları. Telefonda Ürünler, Kasa ve Cari ekranlarındaki düğmeler Süzgeç ve İşlemler altında toplandı."
+  "surum": "0.36.1",
+  "ozet": "e31677b35acb8acd3baee140de4150fe2be9378e809a94cd3f5ffbb5b44ab291",
+  "boy": 2337301,
+  "not": "Yöneticinin Cari / Veresiye ekranındaki Tedarikçi düğmesi kaldırıldı; tedarikçiler menüdeki Tedarikçiler sayfasında."
 }
