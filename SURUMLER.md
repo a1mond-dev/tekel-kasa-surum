@@ -1,5 +1,9 @@
 # Sürümler
 
+## 0.33.1 (02.01.2027)
+İndirim yaparken önce tutar ya da yüzde seçilir, sonra yalnız sayı yazılır; hazır düğmeler var ve yeni toplam hemen görünür.
+Ana sayfadaki bütün kutular basılınca ilgili ayrıntı sayfasını açar. Raporlardaki satış listesi ödeme türüne göre süzülür.
+
 ## 0.33.0 (02.01.2027)
 Menüde Tedarikçiler sayfası: borçlar, son alış, son ödeme ve ödeme günü bir arada; listeden ödeme yapılır. Ana sayfadaki Tedarikçi borcu ve Müşteri alacağı kutularına basılınca sayfası açılır.
 Tedarikçi kartında temsilci, sevkiyatçı, yönetici ve muhasebe kişileri ile IBAN bilgileri. Ödeme yaparken IBAN görünür ve kopyalanır.
