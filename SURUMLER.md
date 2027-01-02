@@ -1,5 +1,11 @@
 # Sürümler
 
+## 0.35.0 (02.01.2027)
+Tahmini kâr: alış fiyatı yazılmamış ürünler için kâr yüzdesi yazın, gerçeğe yakın kâr ana sayfada, raporda ve gün sonu e-postasında ayrıca görünür.
+Kasada olandan fazla nakit çıkışı yazılırsa ve aynı adla ikinci müşteri ya da firma açılırsa program sorar.
+Kasiyer tedarikçi borcunu görmez, firma bilgilerini değiştiremez.
+Alış fiyatı olmayan ürünler tek dokunuşla listelenir; Kasa sayfasında gider ve para hareketleri satışların üstünde.
+
 ## 0.34.1 (02.01.2027)
 Raporlarda Kart ve banka komisyonu kutusu: kartla alınan para, bankanın kestiği komisyon ve hesabınıza geçecek tutar.
 Satış ayrıntısında yönetici o satışın alışını, kart komisyonunu ve kalan kazancı görür.

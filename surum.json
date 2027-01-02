@@ -1,6 +1,6 @@
 {
-  "surum": "0.34.1",
-  "ozet": "fa12bc7e9479f61416e96c88820882b57c442aa3e838536d04cb7e4038a57a48",
-  "boy": 2333649,
-  "not": "Raporlarda Kart ve banka komisyonu kutusu: kartla alınan para, bankanın kestiği komisyon ve hesabınıza geçecek tutar.\nSatış ayrıntısında yönetici o satışın alışını, kart komisyonunu ve kalan kazancı görür."
+  "surum": "0.35.0",
+  "ozet": "277a674246aa93c73d65cad1ab2d32465bab86b5405a8464efc8674da1e3fe63",
+  "boy": 2336036,
+  "not": "Tahmini kâr: alış fiyatı yazılmamış ürünler için kâr yüzdesi yazın, gerçeğe yakın kâr ana sayfada, raporda ve gün sonu e-postasında ayrıca görünür.\nKasada olandan fazla nakit çıkışı yazılırsa ve aynı adla ikinci müşteri ya da firma açılırsa program sorar.\nKasiyer tedarikçi borcunu görmez, firma bilgilerini değiştiremez.\nAlış fiyatı olmayan ürünler tek dokunuşla listelenir; Kasa sayfasında gider ve para hareketleri satışların üstünde."
 }
